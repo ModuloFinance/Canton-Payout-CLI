@@ -1,0 +1,25 @@
+{
+  "name": "cc",
+  "version": "1.0.0",
+  "description": "",
+  "bin": {
+    "cc": "./dist/cc.js"
+  },
+  "scripts": {
+    "cli": "node -r ts-node/register src/cc.ts",
+    "build": "tsc"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "commander": "^13.1.0",
+    "decimal.js": "^10.6.0",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
